@@ -24,7 +24,7 @@ img{max-width:100%;height:auto;display:block}
 .topnav nav a:hover,.topnav nav a.on{color:#111;background:var(--gold)}
 .prog{position:absolute;left:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--red),var(--gold));width:0}
 main{position:relative;z-index:1;padding:28px 12px 60px}
-.pg{max-width:var(--w);margin:0 auto 34px;background:var(--pg);border-radius:6px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px #24242a;position:relative;min-height:0;display:flex;flex-direction:column;scroll-margin-top:60px}
+.pg{max-width:var(--w);margin:0 auto 34px;background:var(--pg);border-radius:6px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px #24242a;position:relative;min-height:0;display:flex;flex-direction:column;scroll-margin-top:64px}
 .pg:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:18px 18px;pointer-events:none}
 .ph{position:relative;display:flex;align-items:center;gap:14px;padding:14px 34px 16px;background:linear-gradient(100deg,#000 0%,#17171b 55%,#3b0710 100%);z-index:1}
 .ph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 34px,var(--red) 34px 46px,#fff 46px 50px,#000 50px 54px)}
@@ -288,3 +288,7 @@ p{margin:0 0 10px}
  .proof{margin-top:12px}
  .cover .arena{height:330px;margin-top:12px}
 }
+
+[id]{scroll-margin-top:64px}
+.askline{text-align:center;font:400 27px/1.15 Bebas;letter-spacing:.03em;color:#fff;margin:26px auto 0;max-width:720px}
+@media (max-width:860px){.pg,[id]{scroll-margin-top:62px}.askline{font-size:23px}}
