@@ -292,3 +292,8 @@ p{margin:0 0 10px}
 [id]{scroll-margin-top:64px}
 .askline{text-align:center;font:400 27px/1.15 Bebas;letter-spacing:.03em;color:#fff;margin:26px auto 0;max-width:720px}
 @media (max-width:860px){.pg,[id]{scroll-margin-top:62px}.askline{font-size:23px}}
+
+.prail{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:26px 44px;padding:28px 26px;border-radius:12px;background:linear-gradient(160deg,#17171b,#101013);border:1px solid #2e2e36}
+.prail img{height:40px;width:auto;max-width:190px;object-fit:contain;opacity:.92}
+.prail .wm{font:400 28px/1 Bebas;letter-spacing:.14em;text-transform:uppercase;color:#f5f2ea;opacity:.92;white-space:nowrap}
+@media (max-width:860px){.prail{gap:20px 26px;padding:20px 14px}.prail img{height:28px;max-width:140px}.prail .wm{font-size:21px}}
