@@ -225,6 +225,10 @@ function valid(e){return /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[A-Za-z]{2,}$/.test(e)
 var viewer=null,returning=false;try{viewer=JSON.parse(ls(KEY)||'null');}catch(e){}
 if(viewer&&!(viewer.email&&valid(viewer.email)))viewer=null;
 returning=!!viewer;
+var DECK='wwe-fanatics-proposal-828146b426',TAG_KEY='wwe828_tag',tag='';
+try{var q=new URLSearchParams(location.search);tag=(q.get('r')||'').trim().slice(0,40).replace(/[^A-Za-z0-9_.\-]/g,'');}catch(e){}
+if(tag){try{sessionStorage.setItem(TAG_KEY,tag);}catch(e){}try{localStorage.setItem(TAG_KEY,tag);}catch(e){}}
+else{try{tag=sessionStorage.getItem(TAG_KEY)||localStorage.getItem(TAG_KEY)||'';}catch(e){}}
 var vid=uuid(),openedAt=null,locked=true,totalActive=0,lastTick=0,sections=[],spent={},inView=new Set(),lastSentActive=-1,sealed=null,enc=null,started=false;
 var pageOpenedAt=new Date().toISOString();
 var cryptoReady=(function(){try{if(!(window.crypto&&crypto.subtle))return Promise.resolve();
@@ -246,7 +250,7 @@ function tick(){var now=performance.now();if(lastTick&&!locked&&document.visibil
 function payload(kind){var secs={},seen=0;Object.keys(spent).forEach(function(k){if(spent[k]>=1){secs[k]=Math.round(spent[k]);seen++;}});
  var v=viewer||{};
  return {v:'wwe1',kind:kind,visit_id:vid,email:v.email||'',name:v.name||'',company:v.company||'',returning:returning,opened_at:openedAt,sent_at:new Date().toISOString(),
-  active_seconds:Math.round(totalActive),sections:secs,pages_seen:seen,pages_total:sections.length,user_agent:navigator.userAgent.slice(0,160),referrer:(document.referrer||'').slice(0,120),screen:screen.width+'x'+screen.height,lang:navigator.language||''};}
+  active_seconds:Math.round(totalActive),sections:secs,pages_seen:seen,pages_total:sections.length,user_agent:navigator.userAgent.slice(0,160),referrer:(document.referrer||'').slice(0,120),screen:screen.width+'x'+screen.height,lang:navigator.language||'',deck:DECK,tag:tag,r:tag};}
 function send(kind,force){if(!viewer||locked)return;tick();var a=Math.round(totalActive);if(!force&&a===lastSentActive)return;lastSentActive=a;
  var p=payload(kind);cryptoReady.then(function(){return seal(p);}).then(function(b){post(ENDPOINT,b);}).catch(function(){});}
 function refreshSnapshot(){if(!viewer||locked||!enc)return;tick();seal(payload('close')).then(function(b){sealed={body:b,active:Math.round(totalActive)};}).catch(function(){});}
