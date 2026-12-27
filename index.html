@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" class="wwe-locked"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WWE Trading Card Game · Partnership Proposal for Fanatics · Godpack Games</title>
 <meta name="robots" content="noindex,nofollow"><meta name="description" content="Private partnership proposal from Godpack Games to Fanatics.">
 <link rel="icon" href="assets/brand/godpack-white.webp">
@@ -172,4 +172,99 @@
 </main>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Card viewer"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><div class="stage"><img id="lbimg" alt=""><div class="cap" id="lbcap"></div></div><button class="nx" aria-label="Next">›</button></div>
 <script src="app.js"></script>
+<style id="wwe-gate-css">
+html.wwe-locked,html.wwe-locked body{overflow:hidden!important}
+html.wwe-locked body>header,html.wwe-locked body>main,html.wwe-locked body>.lb{filter:blur(9px);transition:filter .35s ease;pointer-events:none!important;user-select:none}
+#wwe-gate{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(6,6,7,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);overflow:auto}
+#wwe-gate[hidden]{display:none!important}
+#wwe-gate .wg-card{position:relative;width:100%;max-width:450px;box-sizing:border-box;background:linear-gradient(160deg,#111114 0%,#1a1a1f 60%,#3b0710 100%);color:#fff;border-radius:14px;padding:34px 32px 24px;box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 0 1px rgba(232,185,49,.5);overflow:hidden;font-family:Inter,system-ui,sans-serif}
+#wwe-gate .wg-card:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(90deg,#e8b931 0 34px,#d0021b 34px 46px,#fff 46px 50px,#000 50px 54px)}
+#wwe-gate .wg-logo{display:block;height:118px;width:auto;max-width:100%;margin:6px auto 12px}
+#wwe-gate h2.wg-title{display:block;margin:0 0 6px;text-align:center;font:400 38px/1 Bebas,Anton,Impact,sans-serif;letter-spacing:.06em;color:#fff;text-transform:uppercase}
+#wwe-gate .wg-sub{margin:8px 0 18px;text-align:center;font:400 14.5px/1.45 Inter,sans-serif;color:#cfccc6}
+#wwe-gate label.wg-field{display:block;margin:0 0 12px;text-align:left}
+#wwe-gate label.wg-field span{display:block;margin:0 0 6px;font:700 11px BC,Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e8b931}
+#wwe-gate input[type=email]{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:8px;border:1px solid #3a3a42;background:#0b0b0d;color:#fff;font:500 16px Inter,sans-serif;outline:none}
+#wwe-gate input[type=email]:focus{border-color:#e8b931;box-shadow:0 0 0 3px rgba(232,185,49,.3)}
+#wwe-gate label.wg-consent{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;text-align:left;font:400 12.5px/1.45 Inter,sans-serif;color:#cfccc6;cursor:pointer}
+#wwe-gate label.wg-consent input{margin:2px 0 0;width:17px;height:17px;accent-color:#e8b931;flex:none}
+#wwe-gate .wg-err{min-height:18px;margin:0 0 10px;font:600 13px Inter,sans-serif;color:#ff6b78;text-align:left}
+#wwe-gate button.wg-btn{width:100%;padding:13px 16px 12px;border:0;border-radius:8px;background:linear-gradient(90deg,#b0001a,#e0112a);color:#fff;font:400 22px/1 Bebas,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.2s}
+#wwe-gate button.wg-btn:hover{filter:brightness(1.12)}
+#wwe-gate .wg-foot{margin:16px 0 0;text-align:center;font:700 11px BC,Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8d8a84}
+@media (max-width:480px){#wwe-gate{padding:12px}#wwe-gate .wg-card{padding:28px 20px 20px}#wwe-gate h2.wg-title{font-size:32px}#wwe-gate .wg-logo{height:96px}}
+@media (max-height:700px){#wwe-gate .wg-logo{height:84px;margin-bottom:8px}#wwe-gate .wg-sub{margin-bottom:12px}}
+</style>
+<div id="wwe-gate" role="dialog" aria-modal="true" aria-labelledby="wwe-gate-title">
+  <div class="wg-card">
+    <img class="wg-logo" src="assets/brand/wwe-tcg-logo.webp" alt="WWE Trading Card Game" width="301" height="338">
+    <h2 class="wg-title" id="wwe-gate-title">Trading Card Game Proposal</h2>
+    <p class="wg-sub">Enter your email to read the proposal.</p>
+    <form id="wwe-gate-form" novalidate>
+      <label class="wg-field"><span>Email address</span><input type="email" name="email" inputmode="email" autocomplete="email" maxlength="254" required></label>
+      <label class="wg-consent"><input type="checkbox" name="consent" required><span>I agree that my email address and reading activity on this proposal may be recorded, so the team can follow up.</span></label>
+      <p class="wg-err" role="alert" aria-live="polite"></p>
+      <button class="wg-btn" type="submit">Agree and enter</button>
+    </form>
+    <p class="wg-foot">Confidential</p>
+  </div>
+</div>
+<noscript><style>#wwe-gate{display:none!important}</style><p style="position:fixed;inset:0;z-index:2147483001;margin:0;display:flex;align-items:center;justify-content:center;background:#060607;color:#ddd;font:16px sans-serif;text-align:center;padding:40px">This proposal needs JavaScript enabled.</p></noscript>
+<script id="wwe-gate-js">
+(function(){
+/* Email entry gate + visit tracking for the WWE proposal. Tracking uses the existing WWE Google Form collector and the same encrypted wwe1 payload as the working WWE tracker. */
+var PK='MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtX7870+SKqlvlIOGNsOy6FggVmNcJK/i43K1mXQWDiow+jH7az1hV75Ef6QLBbpd+SjnTOZDwgloIXTBjDIM6zpLo14wmosfP5WU6TcuL4LDKwrzaTPqw/Qd+3jyhQhSqvVeWIAyqHuqbyubOVn7EPqWmJ4lfZN+w2JjzyvaC2DnWdhDHv7vRSRMdIwejjLzAq5pXSSZREYRNqNKIFTjYErl+kjm9BN7v3RCOc/0tWYzpm4HAEsXqMnHLk0xL1ceIaSpk8JzKbhJIiHCyQM2xt/2oLGqSoZ9A8HhNHbpDCVVt/z74awmY+tEt6eNYTSsi3mcAMCDEG+euHjyHA42DwIDAQAB';
+var ENDPOINT='https://docs.google.com/forms/d/e/1FAIpQLSerH9TJMAbpmtCKnDBHps0cnnRdG-SYGaHZzHLEgR3hteR7jw/formResponse',FIELD='entry.931489162',HEARTBEAT_MS=60000;
+var KEY='wwe_viewer',KEY_AT='wwe_email_at';
+var root=document.documentElement,gate=document.getElementById('wwe-gate');
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+function uuid(){try{return crypto.randomUUID();}catch(e){return 'v'+Date.now().toString(36)+Math.random().toString(36).slice(2,10);}}
+function b64(buf){var s='',b=new Uint8Array(buf);for(var i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return btoa(s);}
+function unb64(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});}
+function valid(e){return /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[A-Za-z]{2,}$/.test(e);}
+var viewer=null,returning=false;try{viewer=JSON.parse(ls(KEY)||'null');}catch(e){}
+if(viewer&&!(viewer.email&&valid(viewer.email)))viewer=null;
+returning=!!viewer;
+var vid=uuid(),openedAt=null,locked=true,totalActive=0,lastTick=0,sections=[],spent={},inView=new Set(),lastSentActive=-1,sealed=null,enc=null,started=false;
+var pageOpenedAt=new Date().toISOString();
+var cryptoReady=(function(){try{if(!(window.crypto&&crypto.subtle))return Promise.resolve();
+ return crypto.subtle.importKey('spki',unb64(PK),{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']).then(function(pub){
+  return crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt']).then(function(k){
+   return crypto.subtle.exportKey('raw',k).then(function(raw){return crypto.subtle.encrypt({name:'RSA-OAEP'},pub,raw);}).then(function(wk){enc={k:k,wk:b64(wk)};});});}).catch(function(){});}catch(e){return Promise.resolve();}})();
+function seal(o){if(!enc)return Promise.reject(new Error('no crypto'));var iv=crypto.getRandomValues(new Uint8Array(12));
+ return crypto.subtle.encrypt({name:'AES-GCM',iv:iv},enc.k,new TextEncoder().encode(JSON.stringify(o))).then(function(ct){return 'v1.'+enc.wk+'.'+b64(iv)+'.'+b64(ct);});}
+function post(url,body){if(!body)return;var fb=FIELD+'='+encodeURIComponent(body);try{if(navigator.sendBeacon&&navigator.sendBeacon(url,new Blob([fb],{type:'application/x-www-form-urlencoded'})))return;}catch(e){}try{fetch(url,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:fb});}catch(e){}}
+function labelFor(pg,i){var h=pg.querySelector('.ph h2'),f=pg.querySelector('.pf span:last-child');
+ if(pg.classList.contains('cover'))return 'Page 1: Cover';var m=f&&f.textContent.match(/^(\d+)\s*\/\s*(\d+)/);var n=m?m[1]:String(i+1);
+ return 'Page '+n+': '+(h?h.textContent.trim():'Section '+(i+1));}
+function setupSections(){[].slice.call(document.querySelectorAll('section.pg')).forEach(function(pg,i){sections.push({label:labelFor(pg,i),el:pg});});
+ sections.forEach(function(s){spent[s.label]=0;});
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)inView.add(e.target);else inView.delete(e.target);});},{threshold:[0,.25,.5,.75,1]});sections.forEach(function(s){io.observe(s.el);});}else sections.forEach(function(s){inView.add(s.el);});}
+function visiblePx(el){var r=el.getBoundingClientRect(),h=window.innerHeight||root.clientHeight;return Math.max(0,Math.min(r.bottom,h)-Math.max(r.top,0));}
+function tick(){var now=performance.now();if(lastTick&&!locked&&document.visibilityState==='visible'){var dt=Math.min((now-lastTick)/1000,5);totalActive+=dt;var best=null,bp=0;
+ sections.forEach(function(s){if(!inView.has(s.el))return;var px=visiblePx(s.el);if(px>bp){best=s;bp=px;}});if(best)spent[best.label]+=dt;}lastTick=now;}
+function payload(kind){var secs={},seen=0;Object.keys(spent).forEach(function(k){if(spent[k]>=1){secs[k]=Math.round(spent[k]);seen++;}});
+ var v=viewer||{};
+ return {v:'wwe1',kind:kind,visit_id:vid,email:v.email||'',name:v.name||'',company:v.company||'',returning:returning,opened_at:openedAt,sent_at:new Date().toISOString(),
+  active_seconds:Math.round(totalActive),sections:secs,pages_seen:seen,pages_total:sections.length,user_agent:navigator.userAgent.slice(0,160),referrer:(document.referrer||'').slice(0,120),screen:screen.width+'x'+screen.height,lang:navigator.language||''};}
+function send(kind,force){if(!viewer||locked)return;tick();var a=Math.round(totalActive);if(!force&&a===lastSentActive)return;lastSentActive=a;
+ var p=payload(kind);cryptoReady.then(function(){return seal(p);}).then(function(b){post(ENDPOINT,b);}).catch(function(){});}
+function refreshSnapshot(){if(!viewer||locked||!enc)return;tick();seal(payload('close')).then(function(b){sealed={body:b,active:Math.round(totalActive)};}).catch(function(){});}
+var lastHide=0;function onHide(){if(!viewer||locked)return;var n=Date.now();if(n-lastHide<1500)return;lastHide=n;tick();if(sealed&&sealed.active!==lastSentActive){post(ENDPOINT,sealed.body);lastSentActive=sealed.active;}send('hidden');}
+function setInert(on){[document.querySelector('body>header'),document.querySelector('body>main'),document.getElementById('lb')].forEach(function(el){if(!el)return;if(on)el.setAttribute('inert','');else el.removeAttribute('inert');});}
+function unlock(){locked=false;gate.hidden=true;root.classList.remove('wwe-locked');setInert(false);
+ openedAt=new Date().toISOString();lastTick=performance.now();
+ cryptoReady.then(function(){send('open',true);});
+ if(!started){started=true;setupSections();setInterval(tick,1000);setInterval(refreshSnapshot,5000);setInterval(function(){if(document.visibilityState==='visible')send('heartbeat');},HEARTBEAT_MS);
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')onHide();else lastTick=performance.now();});window.addEventListener('pagehide',onHide);}}
+function lock(){locked=true;gate.hidden=false;root.classList.add('wwe-locked');setInert(true);setTimeout(function(){try{var i=gate.querySelector('input[type=email]');if(i)i.focus({preventScroll:true});}catch(e){}},50);}
+function init(){var form=document.getElementById('wwe-gate-form'),err=gate.querySelector('.wg-err');
+ form.addEventListener('submit',function(ev){ev.preventDefault();var em=form.email.value.trim().toLowerCase();
+  if(!valid(em)){err.textContent='Please enter a valid email address.';form.email.focus();return;}
+  if(!form.consent.checked){err.textContent='Please tick the box to agree before entering.';return;}
+  err.textContent='';viewer={email:em,name:(viewer&&viewer.name)||'',company:(viewer&&viewer.company)||''};ls(KEY,JSON.stringify(viewer));ls(KEY_AT,new Date().toISOString());unlock();});
+ if(viewer){unlock();}else{lock();}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
 </body></html>
